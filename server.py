@@ -262,8 +262,59 @@ _CONCEPT_ONE_WAY = {
     "symbol_of": ("is a symbol of", "is symbolized by"),
     "fulfills": ("fulfills", "is fulfilled by"),
 }
-_CONCEPT_SYMMETRIC = {"contrasts": "contrasts with", "associated": "is associated with"}
+_CONCEPT_SYMMETRIC = {"same_as": "is the same as", "contrasts": "contrasts with",
+                      "associated": "is associated with"}
 _CONCEPT_VERBS = list(_CONCEPT_MIRRORED) + list(_CONCEPT_ONE_WAY) + list(_CONCEPT_SYMMETRIC)
+# Reviewed-and-kept-associated judgments that say only "nothing sharper here" —
+# true, but not worth showing as a reason next to every associated edge.
+_BOILERPLATE_NOTE = re.compile(r"^(Dense but generic|Generic (cross-reference-chain )?co-citation|No verse evidence)")
+
+
+def _easton_see(row):
+    """Easton's own 'See X.' cross-reference for a stub entry, if this is one."""
+    return json.loads(row["data"] or "{}").get("easton_see")
+
+
+def _edge_note(con, a_id, b_id):
+    return con.execute("SELECT verb, note FROM concept_edge_notes WHERE a=? AND b=?",
+                       tuple(sorted((a_id, b_id)))).fetchone()
+
+
+def _concept_refs(con, cid):
+    return {r["ref"] for r in con.execute("SELECT ref FROM concept_mentions WHERE concept_id=?", (cid,))}
+
+
+def _xrefs_between(con, src_refs, dst_refs, limit):
+    """(from, to) cross-references from one concept's verse anchors to another's,
+    expanding same-chapter range targets."""
+    hits, src = [], sorted(src_refs)
+    for i in range(0, len(src), 500):
+        chunk = src[i:i + 500]
+        for r in con.execute(
+                f"SELECT from_ref, to_ref FROM links WHERE type='cross_reference' "
+                f"AND from_ref IN ({','.join('?' * len(chunk))}) ORDER BY from_ref", chunk):
+            hit = next((t for t in _expand_range_ref(r["to_ref"]) if t in dst_refs), None)
+            if hit:
+                hits.append((r["from_ref"], hit))
+                if len(hits) >= limit:
+                    return hits
+    return hits
+
+
+def _assoc_evidence(con, a_refs, b_id):
+    """The mechanical reason an associated edge exists: shared verse anchors and/or
+    a cross-reference between the two concepts' anchors, in either direction (Phase
+    4 stores each pair once, sorted, whichever way the cross-reference ran)."""
+    b_refs = _concept_refs(con, b_id)
+    parts = []
+    shared = sorted(a_refs & b_refs)
+    if shared:
+        parts.append("shared verse " + ", ".join(shared[:2]) + ("…" if len(shared) > 2 else ""))
+    if not shared:
+        xr = _xrefs_between(con, a_refs, b_refs, 1) or _xrefs_between(con, b_refs, a_refs, 1)
+        if xr:
+            parts.append(f"cross-reference {xr[0][0]} → {xr[0][1]}")
+    return "; ".join(parts)
 
 
 def _concept_relation_counts(con, cref):
@@ -292,9 +343,10 @@ def _concept_relation_counts(con, cref):
 @mcp.tool()
 def get_concept(name: str, concept_type: str = "") -> str:
     """Look up a theological concept or lexical keyword in the OT+NT concept graph
-    (5,673 nodes seeded from Easton's Bible Dictionary — see DESIGN.md #5). Returns
-    its definition (with a pointer to the full Easton entry), verse anchors, and
-    entities that instantiate it (e.g. Abraham for Covenant). concept_type
+    (~5,700 nodes seeded from Easton's Bible Dictionary — see DESIGN.md #5). Returns
+    its definition (with a pointer to the full Easton entry), verse anchors, same-as
+    equivalents, and entities that instantiate it (e.g. Abraham for Covenant).
+    Easton cross-reference stubs are followed (Righteousness -> Justification). concept_type
     optional: theme | keyword. A Strong's number ('G225') also resolves directly
     to its keyword node. For typed relations to OTHER concepts (broader/narrower/
     causes/part_of/symbol_of/fulfills/associated), use get_concept_relations(name)."""
@@ -303,47 +355,72 @@ def get_concept(name: str, concept_type: str = "") -> str:
     if not rows:
         con.close()
         return f"No concept found matching {name!r}."
-    out = []
+    out, shown = [], {r["id"] for r in rows}
     for r in rows:
-        data = json.loads(r["data"] or "{}")
-        head = f"{r['label']} ({r['type']}, id={r['id']}" + (f", strong={r['strong']}" if r["strong"] else "") + ")"
-        block = head + f"\n  source={r['source']}, confidence={r['confidence']:g}"
-        defn = (r["definition"] or "").strip()
-        if len(defn) > 400:
-            defn = defn[:400].rsplit(" ", 1)[0] + "…"
-        if defn:
-            block += f"\n  {defn}"
-        elif r["type"] == "keyword" and r["strong"]:
-            block += f"\n  No definition stored on the keyword node itself — see word_study({r['strong']!r}) for the lexicon entry."
-        easton_ref = data.get("easton_ref")
-        if easton_ref:
-            seq = easton_ref.split(".")[1]
-            block += f"\n  Full entry: [{easton_ref}] — read_work('EASTON', chapter={seq})"
-        parent = data.get("derived_from_concept")
-        if parent:
-            prow = con.execute("SELECT label FROM concepts WHERE id=?", (parent,)).fetchone()
-            if prow:
-                block += f"\n  Parent theme: {prow['label']} — get_concept({prow['label']!r})"
-        n = con.execute("SELECT COUNT(*) c FROM concept_mentions WHERE concept_id=?", (r["id"],)).fetchone()["c"]
-        if n:
-            mentions = con.execute(
-                "SELECT ref FROM concept_mentions WHERE concept_id=? LIMIT 12", (r["id"],)).fetchall()
-            refs = ", ".join(m["ref"] for m in mentions)
-            block += f"\n  Mentions ({n} total): {refs}{'…' if n > 12 else ''}"
-        cref = f"concept:{r['id']}"
-        instances = con.execute(
-            "SELECT from_ref, weight FROM links WHERE type='concept_instance_of' AND to_ref=? "
-            "ORDER BY weight DESC LIMIT 8", (cref,)).fetchall()
-        if instances:
-            ents = ", ".join(f"{_concept_label(con, e['from_ref'])} ({e['weight']:g})" for e in instances)
-            block += f"\n  Entities: {ents}"
-        rel_counts = _concept_relation_counts(con, cref)
-        if rel_counts:
-            summary = ", ".join(f"{v} ({c})" for v, c in rel_counts.items())
-            block += f"\n  Relations: {summary} — see get_concept_relations({r['label']!r})"
-        out.append(block)
+        see = _easton_see(r)
+        if not see:
+            out.append(_concept_block(con, r))
+            continue
+        block = (f"{r['label']} ({r['type']}, id={r['id']})\n"
+                 f"  Easton's entry is only a cross-reference: \"See {see['label'].upper()}.\"")
+        if "concept" in see:
+            block += f" Shown below: {see['label']}."
+            out.append(block)
+            if see["concept"] not in shown:
+                shown.add(see["concept"])
+                target = con.execute("SELECT * FROM concepts WHERE id=?", (see["concept"],)).fetchone()
+                out.append(_concept_block(con, target))
+        elif "entity" in see:
+            out.append(block + f" It is a named entity — get_entity({see['entity']!r}).")
+        else:
+            out.append(block + f" No node for it in the concept graph — try get_entity({see['label']!r}).")
     con.close()
     return "\n\n".join(out)
+
+
+def _concept_block(con, r):
+    data = json.loads(r["data"] or "{}")
+    head = f"{r['label']} ({r['type']}, id={r['id']}" + (f", strong={r['strong']}" if r["strong"] else "") + ")"
+    block = head + f"\n  source={r['source']}, confidence={r['confidence']:g}"
+    defn = (r["definition"] or "").strip()
+    if len(defn) > 400:
+        defn = defn[:400].rsplit(" ", 1)[0] + "…"
+    if defn:
+        block += f"\n  {defn}"
+    elif r["type"] == "keyword" and r["strong"]:
+        block += f"\n  No definition stored on the keyword node itself — see word_study({r['strong']!r}) for the lexicon entry."
+    easton_ref = data.get("easton_ref")
+    if easton_ref:
+        seq = easton_ref.split(".")[1]
+        block += f"\n  Full entry: [{easton_ref}] — read_work('EASTON', chapter={seq})"
+    parent = data.get("derived_from_concept")
+    if parent:
+        prow = con.execute("SELECT label FROM concepts WHERE id=?", (parent,)).fetchone()
+        if prow:
+            block += f"\n  Parent theme: {prow['label']} — get_concept({prow['label']!r})"
+    n = con.execute("SELECT COUNT(*) c FROM concept_mentions WHERE concept_id=?", (r["id"],)).fetchone()["c"]
+    if n:
+        mentions = con.execute(
+            "SELECT ref FROM concept_mentions WHERE concept_id=? LIMIT 12", (r["id"],)).fetchall()
+        refs = ", ".join(m["ref"] for m in mentions)
+        block += f"\n  Mentions ({n} total): {refs}{'…' if n > 12 else ''}"
+    cref = f"concept:{r['id']}"
+    same = con.execute(
+        "SELECT CASE WHEN from_ref=? THEN to_ref ELSE from_ref END o FROM links "
+        "WHERE type='concept_same_as' AND (from_ref=? OR to_ref=?)", (cref, cref, cref)).fetchall()
+    if same:
+        block += "\n  Same as: " + ", ".join(_concept_label(con, s["o"]) for s in same)
+    instances = con.execute(
+        "SELECT from_ref, weight FROM links WHERE type='concept_instance_of' AND to_ref=? "
+        "ORDER BY weight DESC LIMIT 8", (cref,)).fetchall()
+    if instances:
+        ents = ", ".join(f"{_concept_label(con, e['from_ref'])} ({e['weight']:g})" for e in instances)
+        block += f"\n  Entities: {ents}"
+    rel_counts = _concept_relation_counts(con, cref)
+    if rel_counts:
+        summary = ", ".join(f"{v} ({c})" for v, c in rel_counts.items())
+        block += f"\n  Relations: {summary} — see get_concept_relations({r['label']!r})"
+    return block
 
 
 @mcp.tool()
@@ -383,19 +460,24 @@ def concepts_in_passage(reference: str) -> str:
 @mcp.tool()
 def get_concept_relations(name: str, verb: str = "", limit: int = 20) -> str:
     """Typed relations for a concept in the OT+NT concept graph: broader/narrower
-    (taxonomy), causes, part_of, symbol_of, fulfills, contrasts — ~430 edges,
-    hand-reviewed against cited evidence (Phase 5/6, weight>=10 only, see
-    DESIGN.md #5). Excludes the much larger 'associated' fallback tier by default
-    (~139,000 mechanical shared-evidence edges, unreviewed) — pass
-    verb='associated' to include it. verb optional: restrict to one verb
-    (broader | narrower | causes | part_of | symbol_of | fulfills | contrasts |
-    associated)."""
+    (taxonomy), causes, part_of, symbol_of, fulfills, same_as (alternate name or
+    translation equivalent, e.g. Christ/Messiah), contrasts — each hand-reviewed
+    against cited evidence and returned with that reason ('why:'), see DESIGN.md #5.
+    Excludes the much larger 'associated' tier by default (~143,000 mechanical
+    shared-evidence edges, mostly unreviewed) — pass verb='associated' for it; each
+    associated edge shows the shared verse or cross-reference that produced it.
+    verb optional: restrict to one verb (broader | narrower | causes | part_of |
+    symbol_of | fulfills | same_as | contrasts | associated)."""
     con = _db()
     rows = _resolve_concepts(con, name, limit=1)
     if not rows:
         con.close()
         return f"No concept found matching {name!r}."
-    concept = rows[0]
+    concept, header_note = rows[0], ""
+    see = _easton_see(concept)
+    if see and "concept" in see:
+        header_note = f" — {concept['label']} is an Easton cross-reference to {see['label']}"
+        concept = con.execute("SELECT * FROM concepts WHERE id=?", (see["concept"],)).fetchone()
     cref = f"concept:{concept['id']}"
     limit = max(1, min(int(limit), 100))
     verbs = [verb] if verb else [v for v in _CONCEPT_VERBS if v != "associated"]
@@ -403,39 +485,58 @@ def get_concept_relations(name: str, verb: str = "", limit: int = 20) -> str:
     if unknown:
         con.close()
         return f"Unknown verb {unknown[0]!r}. Choose from: {', '.join(_CONCEPT_VERBS)}."
-    edges = []  # (phrase, other_ref, weight)
+    best = {}  # (verb, other_ref) -> (phrase, weight); Phase 4 can emit one pair twice
     for v in verbs:
         ttype = f"concept_{v}"
         if v in _CONCEPT_MIRRORED:
-            rows = con.execute(
+            found = [(_CONCEPT_MIRRORED[v], r["o"], r["weight"]) for r in con.execute(
                 "SELECT to_ref o, weight FROM links WHERE type=? AND from_ref=? "
-                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit)).fetchall()
-            edges += [(_CONCEPT_MIRRORED[v], r["o"], r["weight"]) for r in rows]
+                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit * 2))]
         elif v in _CONCEPT_ONE_WAY:
             fwd_phrase, rev_phrase = _CONCEPT_ONE_WAY[v]
-            fwd = con.execute(
+            found = [(fwd_phrase, r["o"], r["weight"]) for r in con.execute(
                 "SELECT to_ref o, weight FROM links WHERE type=? AND from_ref=? "
-                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit)).fetchall()
-            rev = con.execute(
+                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit * 2))]
+            found += [(rev_phrase, r["o"], r["weight"]) for r in con.execute(
                 "SELECT from_ref o, weight FROM links WHERE type=? AND to_ref=? "
-                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit)).fetchall()
-            edges += [(fwd_phrase, r["o"], r["weight"]) for r in fwd]
-            edges += [(rev_phrase, r["o"], r["weight"]) for r in rev]
+                "ORDER BY weight DESC LIMIT ?", (ttype, cref, limit * 2))]
         else:
-            phrase = _CONCEPT_SYMMETRIC[v]
-            sym = con.execute(
+            found = [(_CONCEPT_SYMMETRIC[v], r["o"], r["weight"]) for r in con.execute(
                 "SELECT CASE WHEN from_ref=? THEN to_ref ELSE from_ref END o, weight FROM links "
                 "WHERE type=? AND (from_ref=? OR to_ref=?) ORDER BY weight DESC LIMIT ?",
-                (cref, ttype, cref, cref, limit)).fetchall()
-            edges += [(phrase, r["o"], r["weight"]) for r in sym]
-    if not edges:
+                (cref, ttype, cref, cref, limit * 2))]
+        for phrase, other, weight in found:
+            key = (v, other)
+            if key not in best or (weight or 0) > (best[key][1] or 0):
+                best[key] = (phrase, weight)
+    if not best:
+        msg = f"No {(verb + ' ') if verb else 'typed '}relations found for {concept['label']}{header_note}."
+        if not verb:
+            n = con.execute("SELECT COUNT(*) c FROM links WHERE type='concept_associated' AND (from_ref=? OR to_ref=?)",
+                            (cref, cref)).fetchone()["c"]
+            if n:
+                msg += (f" It has {n} mechanical associated edges — "
+                        f"get_concept_relations({concept['label']!r}, verb='associated').")
         con.close()
-        return f"No {(verb + ' ') if verb else 'typed '}relations found for {concept['label']}."
-    edges.sort(key=lambda e: e[2] or 0, reverse=True)
-    edges = edges[:limit]
-    out = [f"Relations for {concept['label']} ({concept['id']}):"]
-    for phrase, other, weight in edges:
+        return msg
+    edges = sorted(((v, other, phrase, weight) for (v, other), (phrase, weight) in best.items()),
+                   key=lambda e: e[3] or 0, reverse=True)[:limit]
+    out = [f"Relations for {concept['label']} ({concept['id']}){header_note}:"]
+    own_refs = None
+    for v, other, phrase, weight in edges:
         out.append(f"  {phrase} {_concept_label(con, other)} (weight={weight:g})")
+        other_id = other.partition(":")[2]
+        note = _edge_note(con, concept["id"], other_id)
+        if v == "associated":
+            if own_refs is None:
+                own_refs = _concept_refs(con, concept["id"])
+            ev = _assoc_evidence(con, own_refs, other_id)
+            if ev:
+                out.append(f"      evidence: {ev}")
+            if note and note["verb"] == "associated" and not _BOILERPLATE_NOTE.match(note["note"]):
+                out.append(f"      reviewed: {note['note']}")
+        elif note and note["verb"] == ("narrower" if v in _CONCEPT_MIRRORED else v):
+            out.append(f"      why: {note['note']}")
     con.close()
     return "\n".join(out)
 

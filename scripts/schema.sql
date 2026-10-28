@@ -128,3 +128,15 @@ CREATE TABLE IF NOT EXISTS concept_mentions (
   PRIMARY KEY (concept_id, ref)
 );
 CREATE INDEX IF NOT EXISTS idx_concept_mentions_ref ON concept_mentions(ref);
+
+-- The reviewed judgment behind a concept<->concept pair's current verb (Phase 5/6),
+-- loaded from outputs/concept-build-log-*.jsonl; latest judgment per pair wins.
+-- Keyed by unordered pair (a < b): direction lives on the links rows themselves.
+CREATE TABLE IF NOT EXISTS concept_edge_notes (
+  a     TEXT NOT NULL,                   -- concept id, lexically smaller
+  b     TEXT NOT NULL,                   -- concept id, lexically larger
+  verb  TEXT NOT NULL,                   -- verb the judgment set or kept
+  note  TEXT NOT NULL,                   -- the cited-evidence justification
+  batch TEXT,                            -- which judgment batch produced it
+  PRIMARY KEY (a, b)
+);

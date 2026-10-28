@@ -129,6 +129,7 @@ reviewed. This mirrors §4's rule: never auto-promote a low-confidence guess.
 | `part_of` | one direction (part/material→whole/product) | composition or physical part-whole — e.g. Wine `part_of` Drink-offering, Lamp `part_of` Candlestick |
 | `symbol_of` | one direction (symbol→symbolized) | a visible sign standing for something else — e.g. Cloud `symbol_of` Shechinah |
 | `fulfills` | one direction (fulfiller→fulfilled) | a person/event actualizes what an earlier prophecy/type anticipated — e.g. Christ `fulfills` Prophecy, Branch `fulfills` Prophecy |
+| `same_as` | one row (either column matches) | identity: alternate name or translation equivalent stated in Easton's own text — e.g. Christ/Messiah, Advocate/Comforter, Hades/Sheol |
 | `contrasts` | one row (either column matches) | symmetric opposition |
 | `associated` | one row (either column matches) | fallback: real evidence, no sharper verb earned or warranted |
 
@@ -152,6 +153,38 @@ high-weight enough (Christ↔Prophecy: weight 20) that waiting to add the verb u
 the evidence was undeniable, the way `part_of` was added, would just have reproduced
 the same backlog on purpose. Single direction, same reasoning as `part_of`: the verb
 name fixes the reading, no mirrored inverse needed.
+
+`same_as` was added on 2026-10-28, the "second data point" the near-synonym gap
+had been waiting for (Easton's own "See X" stubs, below). It is strict on purpose:
+only pairs whose Easton text states identity — an alternate name (Kirjath-arba,
+"the original name of Hebron") or a translation equivalent (Sheol "= Gr. Hades").
+Near-synonyms with distinct senses (Witch/Wizard, Banner/Ensign, which Easton
+itself distinguishes) and multi-sense headwords (Edom/Seir, where Seir is also a
+Horite chief) stay `associated`. 5 edges at introduction.
+
+**Easton cross-reference stubs** (29 entries whose whole text is "See X.", e.g.
+Righteousness → "See JUSTIFICATION.") are *not* modelled as edges: "See X" is
+Easton's editorial choice of where to discuss a topic, not a claim that the two
+are the same (Ascension → "See CHRIST"). They are stored as `data.easton_see` on
+the stub's node and `get_concept`/`get_concept_relations` follow them to the
+target concept, or point to `get_entity` when the target is a named entity.
+
+**Mislabelled entries rescued (2026-10-28)**: Theographic tags some concept entries
+with a person/place `matchType` (Kingdom of God → `person`, Scapegoat → `place`),
+so seeding skipped them as entity names. 21 hand-picked entries (Holy Ghost, King,
+Kingdom of God, Levite, Heifer, Scapegoat, Revelation of Christ, ...) were seeded
+additively by `scripts/concept_refine.py`, with mechanical edges computed by the
+same Phase 4 rules restricted to pairs involving them; the other ~230 entity-matched
+entries with no same-named entity are spelling variants of people/places and stay
+with `entities`.
+
+**Edge reasons**: every Phase 5/6 judgment's cited-evidence justification is loaded
+into `concept_edge_notes` (keyed by unordered pair; per pair, the latest judgment
+whose verb matches the db's current edge, so a later no-op duplicate can't mask a
+real one). `get_concept_relations` shows it as `why:` on typed edges; `associated`
+edges instead show the mechanical evidence that produced them (shared verse, or a
+cross-reference between the two concepts' anchors in either direction), plus the
+reviewer's note when it says more than "nothing sharper here".
 
 **Confidence floor (settled 2026-09-26, revised 2026-09-28)**: `concept_associated`
 edges below weight 7 stay `associated` permanently, as a matter of policy, not
@@ -202,7 +235,7 @@ label is complete — querying `to_ref` too would double the same relationship f
 the other side. `causes`/`part_of`/`symbol_of`/`fulfills` are single-direction, so
 both `from_ref` and `to_ref` must be checked and phrased accordingly (e.g. "part of"
 vs. "has part"). `contrasts`/`associated` are symmetric single rows, checked via
-`from_ref OR to_ref`. `get_concept`'s inline relation-count summary reuses this exact
+`from_ref OR to_ref`, as is `same_as`. `get_concept`'s inline relation-count summary reuses this exact
 per-verb direction logic (`_concept_relation_counts`) rather than a blanket `(from_ref=?
 OR to_ref=?)` count — the earlier draft of that summary double-counted mirrored
 `broader`/`narrower` pairs (advertising a `narrower` edge that `get_concept_relations`

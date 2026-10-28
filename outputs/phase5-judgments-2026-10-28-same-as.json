@@ -1,0 +1,31 @@
+{
+  "batch_file": "same-as-2026-10-28",
+  "model": "claude-in-session (Opus 5.5) — same_as vocabulary addition; strict identity only (alternate name or translation equivalent stated in Easton's own text), near-synonyms deliberately left associated",
+  "judgments": [
+    {
+      "pair": ["christ", "messiah"],
+      "verb": "same_as",
+      "justification": "Translation equivalents per Easton's own entries: Christ is 'the Greek translation of the Hebrew word rendered Messiah', and Messiah (mashiah) 'is rendered by the LXX Christos' in all 39 OT occurrences."
+    },
+    {
+      "pair": ["advocate", "comforter"],
+      "verb": "same_as",
+      "justification": "Two English renderings of one Greek word, parakletos: Easton's Comforter entry notes the same word 'is translated Advocate in 1 John 2:1', and Advocate notes it is rendered 'Comforter' in John 14:16, 15:26, 16:7."
+    },
+    {
+      "pair": ["hades", "sheol"],
+      "verb": "same_as",
+      "justification": "Easton's Sheol entry states the equivalence directly: '(Heb., the all-demanding world = Gr. Hades, the unknown region)'; Hades notes the LXX uses it to render sheol. Candidate source: Easton's own definition text (no mechanical co-citation edge existed)."
+    },
+    {
+      "pair": ["hebron", "kirjath-arba"],
+      "verb": "same_as",
+      "justification": "Easton's Kirjath-arba entry is 'the original name of Hebron' (Gen 23:2; Josh 15:13), matching Josh 14:15 ('Hebron used to be called Kiriath-arba') — one city under two names, and Kirjath-arba has no other sense."
+    },
+    {
+      "pair": ["captivity", "exile"],
+      "verb": "same_as",
+      "justification": "The two Easton entries treat one referent: both open 'Of [the kingdom of] Israel' and narrate the same Assyrian deportations (2 Kgs 15:29, 17:6) and Babylonian captivity of Judah — duplicate headwords for the same events, not overlapping concepts."
+    }
+  ]
+}

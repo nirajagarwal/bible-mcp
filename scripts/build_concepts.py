@@ -153,16 +153,9 @@ def _normalize_gloss(g: str) -> str:
     return " ".join(tokens).strip()
 
 
-def phase2b_link_keywords(con):
-    """Where a concept's label exactly matches a word's normalized gloss (no fuzzy
-    matching — a wrong link must never masquerade as a confident one), pair it with
-    a type='keyword' node keyed by Strong's number and link concept -> keyword via
-    concept_derived_from. Matches against `words.gloss` (contextual per-occurrence
-    glosses), not `lexicon.headword` (which is the original-script Hebrew/Greek
-    itself, not English, and so cannot ever match an English concept label)."""
-    con.execute("DELETE FROM concepts WHERE type='keyword' AND source='easton'")
-    con.execute("DELETE FROM links WHERE type='concept_derived_from'")
-
+def keyword_index(con):
+    """(normalized English gloss -> [Strong's], Strong's -> majority lemma), the
+    lookup tables phase2b matches concept labels against."""
     # Restrict candidate strongs to content words (Noun/Verb/Adjective/Adverb, by
     # each strong's majority morph category). Function words (article/conjunction/
     # preposition/pronoun-suffix) occasionally carry a compound contextual gloss
@@ -196,9 +189,13 @@ def phase2b_link_keywords(con):
     for r in con.execute("SELECT strong, lemma FROM words WHERE strong IS NOT NULL AND lemma IS NOT NULL"):
         lemma_counts[r["strong"]][r["lemma"]] += 1
     strong_to_lemma = {s: c.most_common(1)[0][0] for s, c in lemma_counts.items()}
+    return by_headword, strong_to_lemma
 
-    concepts = con.execute("SELECT id, label FROM concepts WHERE type='theme'").fetchall()
-    kw_rows, edge_rows, seen_kw = [], [], set()
+
+def keyword_rows(concepts, by_headword, strong_to_lemma, seen_kw):
+    """Keyword-node rows and concept_derived_from edge rows for the given theme
+    concepts (rows with id/label); seen_kw is updated in place."""
+    kw_rows, edge_rows = [], []
     for c in concepts:
         for strong in by_headword.get(c["label"].strip().lower(), []):
             kw_id = f"kw-{strong.lower()}"
@@ -210,6 +207,21 @@ def phase2b_link_keywords(con):
                                  json.dumps({"derived_from_concept": c["id"]})))
             edge_rows.append((f"concept:{c['id']}", f"concept:{kw_id}",
                                "concept_derived_from", 1.0, "easton_lexicon_exact"))
+    return kw_rows, edge_rows
+
+
+def phase2b_link_keywords(con):
+    """Where a concept's label exactly matches a word's normalized gloss (no fuzzy
+    matching — a wrong link must never masquerade as a confident one), pair it with
+    a type='keyword' node keyed by Strong's number and link concept -> keyword via
+    concept_derived_from. Matches against `words.gloss` (contextual per-occurrence
+    glosses), not `lexicon.headword` (which is the original-script Hebrew/Greek
+    itself, not English, and so cannot ever match an English concept label)."""
+    con.execute("DELETE FROM concepts WHERE type='keyword' AND source='easton'")
+    con.execute("DELETE FROM links WHERE type='concept_derived_from'")
+    by_headword, strong_to_lemma = keyword_index(con)
+    concepts = con.execute("SELECT id, label FROM concepts WHERE type='theme'").fetchall()
+    kw_rows, edge_rows = keyword_rows(concepts, by_headword, strong_to_lemma, set())
     if kw_rows:
         con.executemany(
             "INSERT OR IGNORE INTO concepts(id,type,label,strong,definition,source,confidence,data) "

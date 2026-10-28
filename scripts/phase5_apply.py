@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DB = os.environ.get("BIBLE_DB_PATH", os.path.join(ROOT, "db", "bible.db"))
 LOG = os.path.join(ROOT, "outputs", f"concept-build-log-{date.today().isoformat()}.jsonl")
+VERBS = {"associated", "narrower", "causes", "contrasts", "part_of", "symbol_of", "fulfills", "same_as"}
 
 
 def existing_weight(con, a, b):
@@ -41,6 +42,9 @@ def delete_associated(con, a, b):
 def main():
     judgments_path = sys.argv[1]
     data = json.load(open(judgments_path))
+    bad = [j for j in data["judgments"] if j["verb"] not in VERBS]
+    if bad:
+        sys.exit(f"unknown verb {bad[0]['verb']!r} for pair {bad[0]['pair']} — nothing applied")
     con = sqlite3.connect(DB)
     con.row_factory = sqlite3.Row
 
@@ -94,6 +98,13 @@ def main():
             con.execute("INSERT INTO links(from_ref,to_ref,type,weight,source) VALUES(?,?,?,?,?)",
                         (f"concept:{fulfiller}", f"concept:{fulfilled}", "concept_fulfills", w, "llm_verb"))
             counts["fulfills"] = counts.get("fulfills", 0) + 1
+        elif j["verb"] == "same_as":
+            # Symmetric, one row, like contrasts: both nodes denote the same thing
+            # (alternate name, translation equivalent) — see DESIGN.md #5.
+            delete_associated(con, a, b)
+            con.execute("INSERT INTO links(from_ref,to_ref,type,weight,source) VALUES(?,?,?,?,?)",
+                        (f"concept:{a}", f"concept:{b}", "concept_same_as", w, "llm_verb"))
+            counts["same_as"] = counts.get("same_as", 0) + 1
         log_f.write(json.dumps({
             "batch": data.get("batch_file"), "model": data.get("model"),
             "pair": j["pair"], "verb": j["verb"], "justification": j["justification"],
