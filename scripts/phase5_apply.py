@@ -29,7 +29,12 @@ def existing_weight(con, a, b):
         "SELECT weight FROM links WHERE type='concept_associated' AND "
         "((from_ref=? AND to_ref=?) OR (from_ref=? AND to_ref=?))",
         (f"concept:{a}", f"concept:{b}", f"concept:{b}", f"concept:{a}")).fetchone()
-    return row["weight"] if row else 1.0
+    if row:
+        return row["weight"]
+    # A centrality-batch pair may have no associated row (below the lexical edge
+    # threshold); its shared-verse count is the comparable weight.
+    co = con.execute("SELECT verses FROM concept_cooccurrence WHERE a=? AND b=?", tuple(sorted((a, b)))).fetchone()
+    return float(co["verses"]) if co else 1.0
 
 
 def delete_associated(con, a, b):

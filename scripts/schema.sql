@@ -140,3 +140,26 @@ CREATE TABLE IF NOT EXISTS concept_edge_notes (
   batch TEXT,                            -- which judgment batch produced it
   PRIMARY KEY (a, b)
 );
+
+-- Lexical verse anchors (concept_lexical.py): every verse where one of a theme's
+-- audited keyword words (concept_derived_from) occurs in the Hebrew/Aramaic/Greek
+-- text. A second tier beside Easton's citations in concept_mentions, kept apart
+-- so the two kinds of evidence stay distinguishable. Fully derived; rebuilt.
+CREATE TABLE IF NOT EXISTS concept_word_mentions (
+  concept_id TEXT NOT NULL REFERENCES concepts(id),
+  ref        TEXT NOT NULL,              -- OSIS verse ref
+  strong     TEXT NOT NULL,              -- the keyword word that occurs there
+  PRIMARY KEY (concept_id, ref, strong)
+);
+CREATE INDEX IF NOT EXISTS idx_concept_word_mentions_ref ON concept_word_mentions(ref);
+
+-- How often two themes share a verse, over both anchor tiers, and how far above
+-- chance (normalized PMI, -1..1). Ranks the associated tier. Pairs share a verse
+-- only through distinct words: two themes keyed to the same lone word don't.
+CREATE TABLE IF NOT EXISTS concept_cooccurrence (
+  a      TEXT NOT NULL,                  -- concept id, lexically smaller
+  b      TEXT NOT NULL,                  -- concept id, lexically larger
+  verses INTEGER NOT NULL,               -- shared verses (>= 3)
+  npmi   REAL NOT NULL,
+  PRIMARY KEY (a, b)
+);

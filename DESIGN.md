@@ -92,7 +92,7 @@ Validation: sample against Biblindex counts for a few well-studied Fathers.
 
 ---
 
-## 5. OT concept graph (research design — building now)
+## 5. Concept graph (OT+NT; seeded from Easton, anchored on the original languages)
 
 Abstract theological concepts (Covenant, Sacrifice, Sabbath, Holiness, ...) and lexical
 keywords, distinct from the existing `entities` table (named people/places/events).
@@ -167,7 +167,10 @@ Righteousness → "See JUSTIFICATION.") are *not* modelled as edges: "See X" is
 Easton's editorial choice of where to discuss a topic, not a claim that the two
 are the same (Ascension → "See CHRIST"). They are stored as `data.easton_see` on
 the stub's node and `get_concept`/`get_concept_relations` follow them to the
-target concept, or point to `get_entity` when the target is a named entity.
+target concept, or point to `get_entity` when the target is a named entity —
+unless the stub has since been anchored on its own Hebrew/Greek words (below):
+Righteousness, with 354 verses of tsedaqah/tsedeq/dikaiosyne, is then shown as a
+concept in its own right, with Easton's pointer noted alongside.
 
 **Mislabelled entries rescued (2026-10-28)**: Theographic tags some concept entries
 with a person/place `matchType` (Kingdom of God → `person`, Scapegoat → `place`),
@@ -185,6 +188,57 @@ real one). `get_concept_relations` shows it as `why:` on typed edges; `associate
 edges instead show the mechanical evidence that produced them (shared verse, or a
 cross-reference between the two concepts' anchors in either direction), plus the
 reviewer's note when it says more than "nothing sharper here".
+
+**Lexical anchoring (v0.16, 2026-10-28)**: Easton's citations give the median theme
+4 verse anchors (Love: 2), so co-citation ranked Truth's associates as Fable,
+Hemlock, Poison. `scripts/concept_lexical.py` (additive, re-runnable) adds a second
+anchor tier from the words table: every verse where one of a theme's keyword words
+(`concept_derived_from`) occurs in the Hebrew/Aramaic/Greek text, mapped to English
+versification (psalm_offsets + versemap — words.ref is MT/NA-numbered), stored
+apart in `concept_word_mentions` so the two kinds of evidence stay distinguishable.
+The LXX is excluded (a translation; it would double-count the OT).
+
+Before feeding anchors, the keyword links themselves were audited, because Phase 2b
+matched a label against *any* gloss a word ever carries. A link is dropped when the
+label is the word's (head) gloss in under 10% of its occurrences (Covenant → chesed:
+5 of 245, the rest 'loyalty'), when the word is a name (proper noun or gentilic —
+names belong to the entity layer; this also catches the theme Sin → the place Sin),
+or when a hand-kept `WRONG_SENSE` list names an English homograph the gloss rule
+can't see (Hold, Easton's fortress → chazaq 'grasp'; Lie, falsehood → shakab 'lie
+down'; Saint → hagios, mostly the adjective 'holy'). The list came from reading the
+word lists of the 260 most-anchored themes. 1,219 links dropped (866 names, 311
+rare glosses, 42 wrong senses), each logged with its reason to
+`outputs/keyword-audit-2026-10-28.jsonl`.
+
+Easton also has no entry at all for some central concepts — Peace, Joy, Fear,
+Wrath, Praise, Judgment, Servant, Lovingkindness. These are seeded as
+`source='curated'` themes (confidence 0.9) defined only by their words, chosen by
+the same gloss rule held stricter (≥30% of occurrences, ≥3 hits); where Easton has
+the concept under another label (Blessing → Bless, Wisdom → "Wise, wisdom") the
+words attach there instead. A few links the gloss rule can't find are added by hand
+with a reason (chesed, glossed 'loyalty', → Lovingkindness). 18 curated themes.
+
+`concept_cooccurrence` then counts, over both tiers, the verses each pair of themes
+shares and how far above chance (normalized PMI) — two themes resting on the same
+single word don't count as sharing a verse. It ranks the `associated` tier in
+`get_concept_relations` (npmi discounted by `1 - 1/√verses`, since npmi alone ranks
+a 5-verse overlap above a 32-verse one), and pairs with ≥5 shared verses and
+npmi ≥ 0.1 not otherwise linked become new `associated` edges
+(`source='lexical_coverse'`, weight = shared verses; 1,818). Truth's top associates
+are now Lovingkindness, Righteousness, Justice, Judgment, Knowledge, Peace.
+
+**Centrality-first review (2026-10-28)**: five weight-ordered Phase 5 passes left
+only 13% of themes with a typed edge, because mechanical weight tracks how heavily
+Easton cites a concept, not how central it is. `scripts/phase5_central.py` instead
+takes ~110 central themes — picked by hand from the top ~420 by anchor count,
+keeping doctrine, ethics, worship and spiritual beings, dropping objects, body
+parts, places, numbers, directions, times, kinship (no query-traffic signal was
+available) — and prepares each one's top 6 pairs by npmi with ≥7 shared verses,
+the shared-verse analogue of the weight floor below. Same fixed vocabulary and
+cited-evidence rule. First batch: 481 pairs, 30 sharpened (11 `contrasts` —
+Grace/Law, Faith/Law, Flesh/Spirit, Hatred/Love, Peace/War, Bless/Curse, God/Idol;
+8 `narrower`; 5 `causes`; 3 `part_of`; 2 `symbol_of`; 1 `same_as`, Goel/Redeemer).
+A 6% sharpen rate against ~0% in the weight 6–9 tail.
 
 **Confidence floor (settled 2026-09-26, revised 2026-09-28)**: `concept_associated`
 edges below weight 7 stay `associated` permanently, as a matter of policy, not

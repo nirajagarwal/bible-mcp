@@ -1,0 +1,3890 @@
+{
+  "batch_file": "phase5-batch-2026-10-28-central.json",
+  "model": "claude-in-session (Opus 5.5) — centrality-first batch, chunk 1",
+  "judgments": [
+    {
+      "pair": [
+        "god",
+        "son-of-god"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1John.3.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "idolatry"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. Deut.12.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glorify",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (30 shared verses, e.g. 1Cor.10.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (175 shared verses, e.g. 1Cor.1.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "regeneration"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Cor.2.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (38 shared verses, e.g. 1Cor.14.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "slave"
+      ],
+      "justification": "Dense but generic co-occurrence (49 shared verses, e.g. 1Cor.7.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (166 shared verses, e.g. 1Cor.1.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (103 shared verses, e.g. 1Cor.1.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "grace",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (51 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (147 shared verses, e.g. 1Chr.21.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "appeal",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "holy-ghost",
+        "spirit"
+      ],
+      "justification": "Easton's Spirit covers ruah/pneuma as wind, breath, the human spirit and the Holy Spirit; Acts 5:32 ('so also is the Holy Spirit') and 1 Cor 12:13 ('in one Spirit we were all baptized') use the one divine sense — Holy Ghost is a specific sense within Spirit.",
+      "verb": "narrower",
+      "narrower": "holy-ghost",
+      "broader": "spirit"
+    },
+    {
+      "pair": [
+        "chaff",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Dan.2.35) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "east-wind",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. Exod.10.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "spirit",
+        "winnow"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Ezek.12.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "demon",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Tim.4.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "spirit"
+      ],
+      "justification": "Gal 4:29 ('the son born by the flesh persecuted the son born by the Spirit') and 1 Cor 5:5 ('destruction of the flesh, so that his spirit may be saved') set the two in explicit opposition.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "god",
+        "holy-ghost"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.2.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "grace"
+      ],
+      "justification": "Dense but generic co-occurrence (51 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "revelation"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.1.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "gospel"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Cor.4.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "fellowship"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "eternal-life"
+      ],
+      "justification": "1 Tim 1:16: Christ's patience is shown 'as an example to those who would believe in Him for eternal life' — eternal life comes through believing in Christ.",
+      "verb": "causes",
+      "cause": "christ",
+      "effect": "eternal-life"
+    },
+    {
+      "pair": [
+        "christ",
+        "mystery"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.4.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bird",
+        "heaven"
+      ],
+      "justification": "Dense but generic co-occurrence (41 shared verses, e.g. 1Kgs.14.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heaven",
+        "rain"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Kgs.18.45) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "heaven"
+      ],
+      "justification": "Dense but generic co-occurrence (244 shared verses, e.g. 1Chr.16.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fish",
+        "heaven"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Ezek.29.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "creature",
+        "heaven"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Sam.17.46) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "animal",
+        "heaven"
+      ],
+      "justification": "Dense but generic co-occurrence (33 shared verses, e.g. 1Sam.17.44) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hell",
+        "life"
+      ],
+      "justification": "Mark 9:43: 'better for you to enter life crippled than to have two hands and go into hell' — the two are the alternative ends.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "forgiveness-of-sin",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. Acts.10.43) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "goat",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (46 shared verses, e.g. 2Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "offering",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (121 shared verses, e.g. 1Kgs.12.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (49 shared verses, e.g. 2Chr.29.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "passion",
+        "sin"
+      ],
+      "justification": "Jas 1:14 ('each one is tempted when by his own evil desires he is lured away') opens the sequence 1:15 completes: desire, having conceived, gives birth to sin.",
+      "verb": "causes",
+      "cause": "passion",
+      "effect": "sin"
+    },
+    {
+      "pair": [
+        "lust",
+        "sin"
+      ],
+      "justification": "Jas 1:14 ('each one is tempted when by his own evil desires he is lured away') opens the sequence 1:15 completes: desire, having conceived, gives birth to sin.",
+      "verb": "causes",
+      "cause": "lust",
+      "effect": "sin"
+    },
+    {
+      "pair": [
+        "judgment",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (78 shared verses, e.g. 1Chr.18.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judgment",
+        "judgments-of-god"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.6.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judge",
+        "judgment"
+      ],
+      "justification": "Dense but generic co-occurrence (36 shared verses, e.g. 1Kgs.3.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judgment",
+        "widows"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Deut.10.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judgment",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. Ezek.18.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judgment",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. Eccl.5.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "wrath"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Chr.27.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fire",
+        "wrath"
+      ],
+      "justification": "Ezek 22:31: 'I have poured out My indignation upon them and consumed them with the fire of My fury' — fire as the image of divine wrath.",
+      "verb": "symbol_of",
+      "symbol": "fire",
+      "symbolized": "wrath"
+    },
+    {
+      "pair": [
+        "angel",
+        "wrath"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Ps.78.49) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "day",
+        "wrath"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Chr.27.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "wrath"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 2Kgs.3.27) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "wrath"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Thess.5.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "fury"
+      ],
+      "justification": "Dense but generic co-occurrence (25 shared verses, e.g. 2Cor.12.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "jealousy"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Cor.12.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "zeal"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Cor.12.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "fire"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 2Chr.33.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anger",
+        "compassion"
+      ],
+      "justification": "Isa 54:8: 'In a surge of anger I hid My face from you for a moment, but with everlasting kindness I will have compassion on you' — the one replaces the other.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "anger",
+        "destruction"
+      ],
+      "justification": "Isa 10:25: 'My fury against you will subside, and My anger will turn to their destruction.'",
+      "verb": "causes",
+      "cause": "anger",
+      "effect": "destruction"
+    },
+    {
+      "pair": [
+        "justice",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (76 shared verses, e.g. 1Chr.18.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judge",
+        "justice"
+      ],
+      "justification": "Dense but generic co-occurrence (31 shared verses, e.g. 1Kgs.3.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justice",
+        "widows"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.10.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justice",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. Dan.4.34) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justice",
+        "law"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Kgs.2.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justice",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. Eccl.5.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justification",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Cor.5.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "righteousness",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. Heb.11.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judge",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (26 shared verses, e.g. 1Kgs.8.32) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "righteousness",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Kgs.3.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "righteousness"
+      ],
+      "justification": "Heb 11:7: by faith Noah 'became an heir of the righteousness that comes by faith.'",
+      "verb": "causes",
+      "cause": "faith",
+      "effect": "righteousness"
+    },
+    {
+      "pair": [
+        "righteousness",
+        "throne"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Kgs.10.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "justification"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Cor.5.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "sanctification"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.1.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "sanctification"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Cor.1.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "convocation",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. Exod.12.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "holiness",
+        "shekel"
+      ],
+      "justification": "Dense but generic co-occurrence (25 shared verses, e.g. Exod.30.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "dish",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. Num.7.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bowl",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Kgs.7.50) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flour",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 1Chr.9.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "holiness",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Chr.22.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hatred",
+        "love"
+      ],
+      "justification": "2 Sam 13:15 ('his hatred was greater than the love he previously had') and Eccl 9:6 ('their love, their hatred, and their envy') pair them as opposites.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "faith",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 1Cor.13.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (33 shared verses, e.g. 1Cor.16.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "love",
+        "wages"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Pet.2.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "knowledge",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Cor.13.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "grace",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Tim.1.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lovingkindness",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (33 shared verses, e.g. 1Kgs.3.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "lovingkindness"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. Dan.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "lovingkindness"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 1Kgs.8.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lovingkindness",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.20.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lovingkindness",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Sam.22.51) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lovingkindness",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Kgs.3.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "mercy"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Pet.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "mercy"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 1Cor.7.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "father",
+        "mercy"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Pet.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "mercy"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Pet.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "eye"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Sam.24.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "hand"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Chr.21.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "brother",
+        "compassion"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.30.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Kgs.3.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Kgs.3.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "compassion",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Sam.15.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "grace",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (49 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "eye",
+        "grace"
+      ],
+      "justification": "Dense but generic co-occurrence (47 shared verses, e.g. 1Kgs.11.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "grace"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Pet.4.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "grace",
+        "peace"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "grace"
+      ],
+      "justification": "Dense but generic co-occurrence (73 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "grace",
+        "law"
+      ],
+      "justification": "John 1:17 ('the law was given through Moses; grace and truth came through Jesus Christ') and Gal 2:21 ('I do not set aside the grace of God. For if righteousness comes through the law...') set them against each other.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "peace",
+        "rest"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.22.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "peace"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Cor.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "peace",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2John.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "peace",
+        "war"
+      ],
+      "justification": "Eccl 3:8 ('a time for war and a time for peace') and Ps 120:7 ('I am for peace, but when I speak, they are for war'), both among the pair's shared verses.",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "faith",
+        "peace"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Tim.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "joy",
+        "peace"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Gal.5.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "joy",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Chr.20.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "joy"
+      ],
+      "justification": "Dense but generic co-occurrence (30 shared verses, e.g. 1Chr.29.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "joy",
+        "wine"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Isa.22.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "joy",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Kgs.8.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "joy",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Isa.12.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "drink",
+        "joy"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.29.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "hope"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Cor.15.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "end",
+        "hope"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Cor.1.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hope",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Pet.1.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hope",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.15.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hope",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Cor.16.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "hope"
+      ],
+      "justification": "Dense but generic co-occurrence (28 shared verses, e.g. 1John.3.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "promise"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. Gal.3.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (44 shared verses, e.g. 1Pet.1.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "knowledge"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.13.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "gentiles"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Tim.2.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faith",
+        "law"
+      ],
+      "justification": "Gal 2:16: 'a man is not justified by works of the law, but by faith in Jesus Christ.'",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "faith",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Pet.1.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faithful",
+        "witness"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Tim.2.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faithful",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Chr.17.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "faithful"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faithful",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Tim.4.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faithful",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. 1Cor.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "faithful",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Pet.4.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lie",
+        "truth"
+      ],
+      "justification": "1 John 1:6 ('we lie and do not practice the truth') and Eph 4:25 ('put off falsehood and speak truthfully').",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "knowledge",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Tim.2.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "throne",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Kgs.2.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "love",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1John.3.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "law",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Chr.15.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "truth"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Sam.12.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "lie"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Cor.11.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "knowledge",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (29 shared verses, e.g. 1Cor.12.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "age",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.1.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (31 shared verses, e.g. 1Kgs.10.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.2.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "spirit",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Cor.12.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "winds",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Deut.34.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "knowledge"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Cor.8.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "knowledge",
+        "winds"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Eccl.2.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "knowledge"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.1.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "knowledge"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 2Chr.1.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "knowledge",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.12.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "knowledge"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Isa.11.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "fear-of-the-lord-the"
+      ],
+      "justification": "2 Cor 5:11 ('knowing therefore the fear of the Lord') — Easton's Fear of the Lord is the designation of true piety, one specific sense of fear.",
+      "verb": "narrower",
+      "narrower": "fear-of-the-lord-the",
+      "broader": "fear"
+    },
+    {
+      "pair": [
+        "fear",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Chr.16.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (140 shared verses, e.g. 1Chr.13.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "lovingkindness"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 2Sam.9.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "face",
+        "fear"
+      ],
+      "justification": "Dense but generic co-occurrence (77 shared verses, e.g. 1Chr.17.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Pet.2.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "amen",
+        "bless"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Chr.16.36) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bless",
+        "curse"
+      ],
+      "justification": "Deut 11:26 ('I set before you today a blessing and a curse') and Jas 3:9 ('with it we bless our God... and with it we curse men').",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "bless",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Chr.16.36) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "belly",
+        "bless"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.28.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bless",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (130 shared verses, e.g. 1Chr.13.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "age",
+        "bless"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Pet.5.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "amen",
+        "curse"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. Deut.27.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "anathema",
+        "curse"
+      ],
+      "justification": "1 Cor 12:3's 'Jesus be cursed' renders anathema, Easton's 'accursed' — a specific, formal curse.",
+      "verb": "narrower",
+      "narrower": "anathema",
+      "broader": "curse"
+    },
+    {
+      "pair": [
+        "curse",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.12.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "curse"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Deut.29.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "book",
+        "curse"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.34.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "curse",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Kgs.12.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "covenant"
+      ],
+      "justification": "Dense but generic co-occurrence (45 shared verses, e.g. 1Chr.15.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. Deut.29.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "letter"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Chr.34.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "generation"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.16.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "peace"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Ezek.37.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "covenant",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (81 shared verses, e.g. 1Chr.15.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "deuteronomy",
+        "law"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Chr.23.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "law",
+        "letter"
+      ],
+      "justification": "Dense but generic co-occurrence (27 shared verses, e.g. 2Chr.17.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "book",
+        "law"
+      ],
+      "justification": "Dense but generic co-occurrence (27 shared verses, e.g. 2Chr.17.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "law",
+        "moses"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 1Cor.9.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "guard",
+        "law"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Acts.21.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "law",
+        "priest"
+      ],
+      "justification": "Dense but generic co-occurrence (33 shared verses, e.g. 2Chr.15.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "promise"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Tim.1.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "father",
+        "promise"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Pet.3.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "promise"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 2Cor.1.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 2Sam.12.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "oath",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Kgs.8.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.12.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "man",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Kgs.8.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Ezek.17.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hand",
+        "oath"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Sam.14.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "curtain",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Exod.26.33) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. Exod.25.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "tabernacle",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Acts.7.44) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "tent",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Chr.24.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Exod.27.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "testimony"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Acts.4.33) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "prophecy"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Chr.15.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "prophecy"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Pet.1.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "prophet",
+        "scripture"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Luke.16.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "prophet"
+      ],
+      "justification": "Dense but generic co-occurrence (45 shared verses, e.g. 1Kgs.1.32) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "prophet",
+        "vision"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 2Chr.32.32) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "law",
+        "prophet"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 2Kgs.17.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "john",
+        "prophet"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Luke.16.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "book",
+        "prophet"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Chr.32.32) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "zadok"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Chr.15.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "plague",
+        "priest"
+      ],
+      "justification": "Dense but generic co-occurrence (34 shared verses, e.g. Deut.17.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "benaiah",
+        "priest"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Chr.15.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "white"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Chr.5.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "teraphim"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Sam.23.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "threshold"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Sam.5.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "high-priest",
+        "scribes"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. Luke.19.47) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "high-priest",
+        "sadducees"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.5.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "council",
+        "high-priest"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Acts.22.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "elder",
+        "high-priest"
+      ],
+      "justification": "Dense but generic co-occurrence (23 shared verses, e.g. Acts.23.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "high-priest",
+        "pharisees"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. John.11.47) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "high-priest",
+        "jerusalem"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Acts.22.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "peace-offerings",
+        "sacrifice"
+      ],
+      "justification": "Lev 3:3 and 1 Kgs 8:63 treat the peace offering (Heb. shelamim) as one kind of sacrifice, with its own regulations.",
+      "verb": "narrower",
+      "narrower": "peace-offerings",
+      "broader": "sacrifice"
+    },
+    {
+      "pair": [
+        "offering",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (93 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "herd",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (34 shared verses, e.g. 1Kgs.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cattle",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (34 shared verses, e.g. 1Kgs.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "sacrifice",
+        "vows"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Sam.1.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ram",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Chr.15.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "peace-offerings"
+      ],
+      "justification": "Dense but generic co-occurrence (37 shared verses, e.g. 1Chr.16.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "ram"
+      ],
+      "justification": "Dense but generic co-occurrence (39 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "offering"
+      ],
+      "justification": "1 Chr 16:1 ('presented burnt offerings and peace offerings') and Ezek 40:42 list the burnt offering as one kind of offering.",
+      "verb": "narrower",
+      "narrower": "burnt-offering",
+      "broader": "offering"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "herd"
+      ],
+      "justification": "Dense but generic co-occurrence (35 shared verses, e.g. 1Chr.21.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "cattle"
+      ],
+      "justification": "Dense but generic co-occurrence (35 shared verses, e.g. 1Chr.21.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "drink"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "offering",
+        "peace-offerings"
+      ],
+      "justification": "1 Chr 16:1 and Ezek 45:15 list the peace offering alongside the other offerings — one kind of offering.",
+      "verb": "narrower",
+      "narrower": "peace-offerings",
+      "broader": "offering"
+    },
+    {
+      "pair": [
+        "offering",
+        "ram"
+      ],
+      "justification": "Dense but generic co-occurrence (83 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lamb",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (83 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flour",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (43 shared verses, e.g. 1Chr.23.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "goat",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (53 shared verses, e.g. 2Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "drink-offering",
+        "offering"
+      ],
+      "justification": "2 Kgs 16:13 ('his burnt offering and his meal offering, poured his drink offering') and Joel 1:9 ('grain and drink offerings') — one kind of offering.",
+      "verb": "narrower",
+      "narrower": "drink-offering",
+      "broader": "offering"
+    },
+    {
+      "pair": [
+        "atonement",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1John.4.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "man",
+        "redemption"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Tim.2.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "redemption"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Cor.1.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "ransom"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Kgs.1.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hand",
+        "ransom"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Sam.12.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ransom",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.13.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "ransom"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Chr.17.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "ransom"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Chr.17.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "goel",
+        "redeemer"
+      ],
+      "justification": "Easton's Redeemer entry opens 'Heb. goel' — the same office, the kinsman who redeems and avenges (Deut 19:6, Num 35:12, 'avenger' = goel).",
+      "verb": "same_as"
+    },
+    {
+      "pair": [
+        "murder",
+        "redeemer"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Deut.19.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "blood",
+        "redeemer"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 2Sam.14.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "redeemer"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Sam.14.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "city",
+        "redeemer"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Deut.19.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hand",
+        "redeemer"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. Acts.7.35) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "rock",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Sam.22.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (63 shared verses, e.g. 1Chr.16.35) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Tim.2.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bless",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Sam.22.47) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Chr.20.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "salvation"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Pet.1.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "repentance"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Cor.7.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bitter",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Sam.1.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hunting",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Ezek.13.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "vows"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Sam.1.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "spring"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Gen.7.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "murder"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1John.3.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (49 shared verses, e.g. 1John.3.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "child",
+        "death"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Sam.6.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "death",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Cor.5.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "death",
+        "law"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.15.56) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "death",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Sam.5.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bless",
+        "death"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Deut.30.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "death",
+        "justice"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.19.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "resurrection-of-the-dead"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Cor.15.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "resurrection-of-the-dead"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Pet.1.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "resurrection-of-the-dead"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1John.3.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "resurrection-of-christ"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.9.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "resurrection-of-christ"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.6.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "resurrection-of-christ"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.6.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "light",
+        "moon"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. Eccl.12.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "light",
+        "sun"
+      ],
+      "justification": "Dense but generic co-occurrence (21 shared verses, e.g. 2Sam.23.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cloud",
+        "light"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Sam.23.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "light",
+        "oil"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Exod.25.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "light",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Cor.6.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "eye",
+        "light"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Sam.14.27) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "sun"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.13.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "day"
+      ],
+      "justification": "Dense but generic co-occurrence (30 shared verses, e.g. 1Thess.5.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "dwell"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Kgs.8.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "earth"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. Amos.4.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "face"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Cor.4.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "darkness",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Cor.4.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "age",
+        "glory"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Chr.29.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 1Chr.16.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cherub",
+        "glory"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Ezek.1.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Pet.1.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "throne"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Sam.2.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "glory",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (87 shared verses, e.g. 1Cor.10.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cloud",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Kgs.8.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "honor",
+        "throne"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Sam.2.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "honor",
+        "wise-wisdom"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.1.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "exile",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Sam.4.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Sam.6.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "elder",
+        "honor"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Sam.15.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "face",
+        "shame"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Chr.32.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "shame"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Chr.32.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "shame"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.1.27) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "day",
+        "shame"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Dan.9.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "face",
+        "pride"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Hos.5.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "pride"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. Ezek.33.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "humility"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Pet.3.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "praise",
+        "songs"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.23.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "holiness",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.16.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "praise",
+        "righteousness"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Isa.61.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (50 shared verses, e.g. 1Chr.16.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "justice",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.8.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judgment",
+        "praise"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.8.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "beast",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Acts.7.42) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "throne",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Rev.11.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jew",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.13.43) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "spirit",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Heb.9.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. John.4.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "worship"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.16.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ear",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Pet.3.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (51 shared verses, e.g. 1Kgs.17.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Pet.3.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "prayer",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Kgs.8.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "eye",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Kgs.8.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "offering",
+        "prayer"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.33.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "palace",
+        "temple"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Chr.29.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "doors",
+        "temple"
+      ],
+      "justification": "2 Kgs 18:16 ('the doors and doorposts of the temple') and 1 Kgs 7:50 (the gold hinges for the doors of the inner house) — a component of the temple.",
+      "verb": "part_of",
+      "part": "doors",
+      "whole": "temple"
+    },
+    {
+      "pair": [
+        "sitting",
+        "temple"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.3.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "high-priest",
+        "temple"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Acts.5.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "building",
+        "temple"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Chr.29.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "court",
+        "temple"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Chr.23.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "bar",
+        "tabernacle"
+      ],
+      "justification": "Exod 26:26: 'five crossbars of acacia wood for the frames on one side of the tabernacle' — a structural component.",
+      "verb": "part_of",
+      "part": "bar",
+      "whole": "tabernacle"
+    },
+    {
+      "pair": [
+        "encamp",
+        "tabernacle"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. Josh.4.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "court",
+        "tabernacle"
+      ],
+      "justification": "Easton's Court is 'the enclosure of the tabernacle'; Exod 27:19 lists 'all the pins of the court' with the tabernacle's own.",
+      "verb": "part_of",
+      "part": "court",
+      "whole": "tabernacle"
+    },
+    {
+      "pair": [
+        "tabernacle",
+        "villages"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Exod.27.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "offering",
+        "tabernacle"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Chr.16.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "dwell",
+        "tabernacle"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 1Chr.17.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "house",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Chr.22.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.26.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. Dan.9.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "face",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. Dan.9.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "sanctuary"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Chr.22.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "laver"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Sam.2.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (103 shared verses, e.g. 1Chr.16.40) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "peace-offerings"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Chr.21.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "fat"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Kgs.8.64) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "building"
+      ],
+      "justification": "Dense but generic co-occurrence (48 shared verses, e.g. 1Chr.21.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "altar",
+        "blood"
+      ],
+      "justification": "Dense but generic co-occurrence (38 shared verses, e.g. 2Chr.29.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "rest"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Chr.28.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Chr.22.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "horn"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.15.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "elder"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Chr.15.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "face"
+      ],
+      "justification": "Dense but generic co-occurrence (50 shared verses, e.g. 1Chr.13.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ark",
+        "tent"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.15.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "sabbath",
+        "synagogue"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Acts.13.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "pharisees",
+        "sabbath"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. John.9.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "month",
+        "sabbath"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Chr.23.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "burnt-offering",
+        "sabbath"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.23.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "day",
+        "sabbath"
+      ],
+      "justification": "Dense but generic co-occurrence (57 shared verses, e.g. 2Chr.36.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jew",
+        "sabbath"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.18.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "gold"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 1Chr.28.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "street"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.23.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.12.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "holiness"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Exod.28.36) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "eating"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. Deut.12.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "clean",
+        "priest"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Ezek.22.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "purification"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Hag.2.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "day",
+        "purification"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. Acts.21.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "circumcision",
+        "gentiles"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.10.45) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "circumcision",
+        "flesh"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Col.2.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "circumcision"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Col.2.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "circumcision",
+        "father"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.16.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "circumcision",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.7.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "idol",
+        "silver"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Deut.7.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "idol"
+      ],
+      "justification": "1 Chr 16:26: 'all the gods of the nations are idols, but it is the LORD who made the heavens.'",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "earth",
+        "idol"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Sam.6.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "hand",
+        "idol"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 1Sam.6.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "house",
+        "idol"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Chr.33.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "day",
+        "idol"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Kgs.10.27) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "blood"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Ezek.16.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "sin"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Kgs.21.11) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "eye"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Chr.33.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "face"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Kgs.11.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "heart"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Ezek.11.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "abomination",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Dan.9.27) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ambassador",
+        "angel"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 2Chr.35.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "angel",
+        "messenger"
+      ],
+      "justification": "Easton's Angel: the word, in both Hebrew and Greek, signifies a messenger; 1 Chr 14:1 uses it of Hiram's human messengers. Angels are God's messengers, one kind within the broader term.",
+      "verb": "narrower",
+      "narrower": "angel",
+      "broader": "messenger"
+    },
+    {
+      "pair": [
+        "angel",
+        "stars"
+      ],
+      "justification": "Rev 1:20, among the shared verses: 'the seven stars are the angels of the seven churches'; Rev 2:1 continues the image.",
+      "verb": "symbol_of",
+      "symbol": "stars",
+      "symbolized": "angel"
+    },
+    {
+      "pair": [
+        "angel",
+        "fury"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Ps.78.49) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "angel",
+        "sitting"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.6.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "angel",
+        "seven"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Sam.11.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "demon",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Acts.17.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "demon",
+        "man"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Luke.4.33) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "devil",
+        "god"
+      ],
+      "justification": "1 John 3:10: 'by this the children of God are distinguished from the children of the devil.'",
+      "verb": "contrasts"
+    },
+    {
+      "pair": [
+        "chosen",
+        "tribe"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. 1Kgs.11.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "chosen",
+        "thousands"
+      ],
+      "justification": "Dense but generic co-occurrence (17 shared verses, e.g. 1Chr.7.40) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "chosen",
+        "war"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Chr.19.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "chosen",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2John.1.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "chosen",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Kgs.11.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "chosen",
+        "sacrifice"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Chr.7.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "election-of-grace",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.1.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "predestination"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.2.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "church"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. 1Cor.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "church",
+        "ear"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Acts.11.22) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "church",
+        "husband"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.14.35) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "church",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (34 shared verses, e.g. 1Cor.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "church",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "church",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Cor.1.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "apostle",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Cor.1.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "apostle",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Cor.2.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "apostle",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (24 shared verses, e.g. 1Cor.1.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "apostle",
+        "man"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 1Cor.4.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gentiles",
+        "gospel"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Acts.15.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gospel",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Cor.4.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gospel",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Thess.1.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "brother",
+        "gospel"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.15.1) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "gospel"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Pet.4.17) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gospel",
+        "lord"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.9.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "servant",
+        "slave"
+      ],
+      "justification": "Dense but generic co-occurrence (29 shared verses, e.g. 1Cor.12.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "minister",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Cor.3.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "king",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (152 shared verses, e.g. 1Chr.21.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "prophet",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (33 shared verses, e.g. 1Kgs.14.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ear",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Chr.17.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ox",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Kgs.1.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "herd",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Chr.27.29) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fat",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Ezek.34.14) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Pet.2.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "dwell",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. Amos.3.12) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "servant",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Sam.17.34) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "eating",
+        "shepherd"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.9.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lamb",
+        "ram"
+      ],
+      "justification": "Dense but generic co-occurrence (68 shared verses, e.g. 1Chr.29.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cattle",
+        "lamb"
+      ],
+      "justification": "Dense but generic co-occurrence (49 shared verses, e.g. 1Sam.15.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "herd",
+        "lamb"
+      ],
+      "justification": "Dense but generic co-occurrence (44 shared verses, e.g. 1Sam.15.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lamb",
+        "ox"
+      ],
+      "justification": "Dense but generic co-occurrence (20 shared verses, e.g. 1Sam.14.34) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lamb",
+        "peace-offerings"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. Ezek.45.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lamb",
+        "year"
+      ],
+      "justification": "Dense but generic co-occurrence (53 shared verses, e.g. Exod.12.5) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "host",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (14 shared verses, e.g. 2Kgs.19.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "army",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 2Kgs.19.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "priest",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Chr.34.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "life",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Sam.14.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (18 shared verses, e.g. 2Chr.20.24) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "lord",
+        "remnant"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 2Kgs.19.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ear",
+        "exile"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 1Chr.17.25) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "exile",
+        "month"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 2Kgs.24.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "exile",
+        "river"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.5.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "exile",
+        "year"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 2Chr.36.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "exile",
+        "king"
+      ],
+      "justification": "Dense but generic co-occurrence (48 shared verses, e.g. 1Chr.5.26) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "daughter",
+        "exile"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 2Kgs.24.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "judge",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Isa.11.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gate",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Deut.14.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "food",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Ezek.16.49) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "brother",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. 2Sam.13.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "daughter",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 2Sam.12.3) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "eye",
+        "poor"
+      ],
+      "justification": "Dense but generic co-occurrence (10 shared verses, e.g. 1Sam.18.23) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "offering"
+      ],
+      "justification": "Dense but generic co-occurrence (21 shared verses, e.g. 1Chr.18.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "christ",
+        "gift"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.1.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "spirit"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Cor.12.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "jesus"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1Cor.1.7) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "servant"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.18.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "gift",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (22 shared verses, e.g. 1Cor.12.28) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "creation",
+        "god"
+      ],
+      "justification": "Dense but generic co-occurrence (16 shared verses, e.g. 1Cor.8.6) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "creation",
+        "earth"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Col.1.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "providence"
+      ],
+      "justification": "Dense but generic co-occurrence (12 shared verses, e.g. Acts.3.13) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "king",
+        "providence"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.16.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "earth",
+        "providence"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Chr.16.31) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "lip"
+      ],
+      "justification": "Dense but generic co-occurrence (15 shared verses, e.g. 1Kgs.5.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "ear",
+        "heart"
+      ],
+      "justification": "Dense but generic co-occurrence (19 shared verses, e.g. 1Cor.2.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "love"
+      ],
+      "justification": "Dense but generic co-occurrence (32 shared verses, e.g. 1Cor.2.9) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "winds"
+      ],
+      "justification": "Dense but generic co-occurrence (27 shared verses, e.g. Deut.2.30) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "fear",
+        "heart"
+      ],
+      "justification": "Dense but generic co-occurrence (36 shared verses, e.g. 1Sam.12.20) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "heart",
+        "life"
+      ],
+      "justification": "Dense but generic co-occurrence (66 shared verses, e.g. 1Chr.22.19) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "passion"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1John.2.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "lust"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. 1John.2.16) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "washing"
+      ],
+      "justification": "Dense but generic co-occurrence (13 shared verses, e.g. 2Kgs.5.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "cook",
+        "flesh"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. 1Kgs.19.21) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "heifer"
+      ],
+      "justification": "Dense but generic co-occurrence (7 shared verses, e.g. Gen.41.18) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "flesh",
+        "white"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. Lev.13.10) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "tribulation"
+      ],
+      "justification": "Dense but generic co-occurrence (9 shared verses, e.g. 2Cor.1.4) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "mystery"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 1Cor.14.2) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "jesus",
+        "scripture"
+      ],
+      "justification": "Dense but generic co-occurrence (11 shared verses, e.g. 2Tim.3.15) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    },
+    {
+      "pair": [
+        "god",
+        "scripture"
+      ],
+      "justification": "Dense but generic co-occurrence (8 shared verses, e.g. Gal.3.8) — no specific textual claim in the shared verses supports a sharper verb than associated.",
+      "verb": "associated"
+    }
+  ]
+}
