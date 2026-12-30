@@ -101,7 +101,7 @@ outputs layer) are CC BY-NC 4.0. Full details: `LICENSE.md`, attributions in
 Three ways to use it:
 1. **Remote (no install)** — add the hosted endpoint as a custom connector in any
    MCP client (Claude: Settings → Connectors → Add custom connector):
-   `https://bible-mcp-server.fly.dev/mcp`
+   `https://bible-mcp.theappcommons.com/mcp`
 2. **Local (stdio)** — clone, download `db/bible.db` from the latest GitHub
    Release (or rebuild from `data/sources/`), add the config above.
 3. **Self-host** — `Dockerfile` ships the Streamable-HTTP server; see `DEPLOY.md`.

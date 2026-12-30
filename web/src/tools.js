@@ -1,4 +1,4 @@
-export const ENDPOINT = 'https://bible-mcp-server.fly.dev/mcp';
+export const ENDPOINT = 'https://bible-mcp.theappcommons.com/mcp';
 
 // Mirrors the tool signatures documented in server.py / README.md.
 // Each param: { name, type: 'text'|'number'|'checkbox', default, placeholder, help, required }
@@ -132,15 +132,21 @@ export async function callTool(name, args) {
     throw new Error(`HTTP ${res.status}: ${raw.slice(0, 300)}`);
   }
 
-  // Streamable HTTP frames each response as SSE: "event: message\ndata: {...}\n\n"
-  const dataLines = raw
-    .split('\n')
-    .filter((l) => l.startsWith('data:'))
-    .map((l) => l.slice(5).trim());
-  if (!dataLines.length) {
-    throw new Error('Unexpected response format: ' + raw.slice(0, 300));
+  // Accept plain JSON (Cloudflare proxy) or SSE frames ("data: {...}")
+  let payload;
+  const trimmed = raw.trim();
+  if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+    payload = JSON.parse(trimmed);
+  } else {
+    const dataLines = raw
+      .split('\n')
+      .filter((l) => l.startsWith('data:'))
+      .map((l) => l.slice(5).trim());
+    if (!dataLines.length) {
+      throw new Error('Unexpected response format: ' + raw.slice(0, 300));
+    }
+    payload = JSON.parse(dataLines.join(''));
   }
-  const payload = JSON.parse(dataLines.join(''));
 
   if (payload.error) {
     throw new Error(payload.error.message || 'Unknown error');
